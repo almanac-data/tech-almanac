@@ -23,8 +23,8 @@ access:
   rate_limit: 60 requests/minute per API key (429 beyond that)
 format:
 - json
-status: live
-status_since: '2026-10-31'
+status: superseded
+status_since: '2027-01-02'
 status_source: curator
 observed:
   checked: '2026-12-11'
@@ -47,5 +47,6 @@ coverage:
 license: CC-BY-SA-4.0 (Libraries.io Terms and Conditions, "Licensing of Libraries.io Data", data-specific statement)
 attribution: '"includes data gathered by Libraries.io" (publications) or "powered by Libraries.io" (services), per the Libraries.io terms'
 notes: |
+  Shut down; checked 2027-01-02. https://libraries.io/ and https://libraries.io/api both redirect (302) to a SonarQube product page (https://www.sonarsource.com/products/sonarqube/advanced-security/) that has nothing to do with this dataset, and https://libraries.io/data answers 403. The operators' email to users, quoted in https://github.com/badges/shields/issues/12320, says "We will be shutting down libraries.io, including the API, on November 30th" (2026) and "After that date, API requests will fail and your API keys will stop working"; it suggests https://deps.dev/ instead. No notice was found on the site itself. An API endpoint (https://libraries.io/api/platforms) still answered 401 "An API key is required" on 2027-01-02; access with a valid key wasn't tested. The notes below describe the service before the shutdown.
   Human-verified 2026-10-31: HTTP 200. The API page says "All API requests must include api_key parameter" and "All requests are subject to a 60 request/minute rate limit based on your API key"; its examples show recent data (an npm package's "latest_stable_release_published_at": "2026-10-19"). The home page says "Libraries.io is a free service that collects publicly available open source package information scraped from the internet. With it you can search 9.96M packages" and warns "Data available via Libraries.io is scraped from the internet and not validated, corrected, or curated for accuracy", pointing to the paid Tidelift offering. The old open-data page https://libraries.io/data now redirects (301) to the home page, so bulk dumps are no longer offered there; the last Zenodo release found (record 3626071, version 1.6.0, published 2020-01-12, licence cc-by-4.0) is frozen and is not catalogued here. Operator: the terms say "The Libraries.io name and logos are the trademarks of Tidelift, Inc.", while the footer reads "Copyright © 2026 SourceSource SA" (apparently a misspelling of SonarSource SA, Tidelift's parent; not verified) and links Sonar products. Jurisdiction national/US records Tidelift's seat only; it may be more accurate to treat the operator as Swiss. No API call was made (no key). Cadence "irregular" is a placeholder: data is continuously scraped, frequency not checked.
   Licence checked 2026-10-31: Terms and Conditions (https://libraries.io/terms), section "Licensing of Libraries.io Data": "Data provided by the Service is licensed to you under version 4.0 of the Creative Commons Attribution, Share Alike license (CC BY-SA). This license grants permissive rights for users to use the data commercially..." and "You may comply with Sec. 3(1)(A)(i) of CC BY-SA by using the text 'includes data gathered by Libraries.io' in your publication or 'powered by Libraries.io' if providing a service." The footer repeats "Data is available under CC-BY-SA 4.0 license". Share-alike applies to derived datasets.
